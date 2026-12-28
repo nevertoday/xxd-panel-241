@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 241｜Poetic Specimen Study: presents a photo's subject as a page from a poetic museum-style specimen catalogue — only part of the subject shown as highly detailed black-and-white photography with tactile grain, the missing part completed by large untouched white space and one fragile, imperfect hand-drawn contour — with a few isolated square texture samples as material evidence, sparse sensory words naming intangible qualities rather than anatomy, small bold lowercase grotesk labels in Swiss-style editorial typography, a thin margin rule, restrained asymmetry and slight analogue print imperfections; the look stays strictly black and white. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-241 or asks for specimen-plate, poetic taxonomy, partial monochrome photo with hand-drawn contour or Swiss editorial catalogue pages from a photo.",
-  "short_description": "标本诗学图鉴：把主体做成一页诗意标本，一半精密黑白照片，缺口是空白里的手绘轮廓",
+  "short_description": "黑白残影·手绘细线补缺·残件修复簿：把主体做成一页诗意标本，一半精密黑白照片，缺口是空白里的手绘轮廓",
   "zh-CN": {
-    "name": "标本诗学图鉴",
+    "name": "黑白残影·手绘细线补缺·残件修复簿",
+    "old_name": "标本诗学图鉴",
+    "open": "东西只留一半黑白照片，另一半掏空成细线。旁边再切出三块纹理方格，像在拆解实物。",
+    "points": [
+      {
+        "title": "留住关键处就认得出",
+        "text": "站枝鹦鹉那张，鸟正收爪扣在细线画的枝条上。蓝黄羽毛退成黑白，胸腹和长尾空成细线。好在头部、翅膀中上段和两只爪子留了实拍。变了大半照样认得出是金刚鹦鹉。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "实拍切面刚好接上线稿",
+        "text": "树莓蛋糕那张，微颤的细线勾出右半边轮廓。左边实拍的夹心一到中线，正好接上右边的波浪线。两半把层位对上了，看着还是同一块蛋糕。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "主体只留局部实拍，其余退成细线。再从原图切几块方形材质，排在边缘一侧。方格补回线稿缺掉的质感，空出大半也不单薄。",
+    "trick_prompt": "黑白标本风，主体只留局部为黑白摄影，其余留白并用细线补全轮廓；一侧排几块方形材质切片，配细边线和小写感官短词。",
+    "when": "拍到肌理丰富的照片时用：长毛猫、鹦鹉、切块蛋糕，或者雪山。",
     "tagline": "把主体做成一页诗意标本：一部分是精密黑白照片，缺口是空白里的脆弱手绘轮廓。",
     "look": "主体像博物馆图录里的一件标本：只有一部分以高度精细、带颗粒的黑白照片呈现，缺失的那部分用大片未触碰的空白和一条脆弱、不完美的手绘轮廓线补上。旁边散着几个独立的方形材质小样，像物证。几个稀疏的感觉词标注的是摸不到的性质，而不是解剖说明，用小而粗的小写无衬线字，按瑞士式编辑排版放置，配一条细细的边线。整页只有黑白，留白极多，构图克制地不对称，带一点模拟印刷的小误差。",
     "traits": [
