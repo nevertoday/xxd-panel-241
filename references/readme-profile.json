@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 241｜Poetic Specimen Study: presents a photo's subject as a page from a poetic museum-style specimen catalogue — only part of the subject shown as highly detailed black-and-white photography with tactile grain, the missing part completed by large untouched white space and one fragile, imperfect hand-drawn contour — with a few isolated square texture samples as material evidence, sparse sensory words naming intangible qualities rather than anatomy, small bold lowercase grotesk labels in Swiss-style editorial typography, a thin margin rule, restrained asymmetry and slight analogue print imperfections; the look stays strictly black and white. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-241 or asks for specimen-plate, poetic taxonomy, partial monochrome photo with hand-drawn contour or Swiss editorial catalogue pages from a photo.",
+  "skill_description": "XXD Panel 241｜Monochrome Traces: presents a photo's subject as a page from a poetic museum-style specimen catalogue — only part of the subject shown as highly detailed black-and-white photography with tactile grain, the missing part completed by large untouched white space and one fragile, imperfect hand-drawn contour — with a few isolated square texture samples as material evidence, sparse sensory words naming intangible qualities rather than anatomy, small bold lowercase grotesk labels in Swiss-style editorial typography, a thin margin rule, restrained asymmetry and slight analogue print imperfections; the look stays strictly black and white. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-241 or asks for specimen-plate, poetic taxonomy, partial monochrome photo with hand-drawn contour or Swiss editorial catalogue pages from a photo.",
   "short_description": "黑白残影·手绘细线补缺·残件修复簿：把主体做成一页诗意标本，一半精密黑白照片，缺口是空白里的手绘轮廓",
   "zh-CN": {
     "name": "黑白残影·手绘细线补缺·残件修复簿",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Poetic Specimen Study",
+    "name": "Monochrome Traces · Hand-Drawn Line Infill · Restoration Log",
+    "old_name": "Poetic Specimen Study",
+    "open": "Only half of the subject remains as a black-and-white photo. The other half is left blank, with its outline completed in fine lines. Three texture squares sit beside it, as if the object were being taken apart.",
+    "points": [
+      {
+        "title": "Keep the key details and you can still recognise it",
+        "text": "In the perched parrot image, the bird grips the fine-line branch with its claws curled around it. Its blue and yellow feathers turn black and white; its chest, belly and long tail are left as fine-line outlines. The head, the upper parts of the wings and both claws remain photographic. Even with most of the bird reduced to fine lines, you can still tell it is a macaw.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "The photo edge meets the line drawing",
+        "text": "In the raspberry cake image, a fine, slightly shaky line traces the right half. The photographed cut face on the left meets the wavy line at the centre. The layers line up across both halves, so it still looks like one cake.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Keep only part of the subject as a photo; let the rest recede into fine lines. Crop a few square texture samples from the original photo and arrange them along one side. The squares restore the texture missing from the line drawing, so the image still feels substantial with most of it left blank.",
+    "trick_prompt": "Black-and-white specimen style, keep only part of the subject as black-and-white photography; leave the rest blank and complete the outline with fine lines; arrange a few square material samples along one side, with fine border lines and short sensory words in lowercase.",
+    "when": "Use this when you have a photo rich in texture: a long-haired cat, a parrot, a piece of cake, or a snowy mountain.",
     "tagline": "Makes a poetic specimen page: part precise black-and-white photo, the missing part a fragile drawn contour.",
     "look": "The subject is shown like a specimen in a museum catalogue: only part of it appears as highly detailed, grainy black-and-white photography, and the missing part is completed by large untouched white space and one fragile, imperfect hand-drawn contour. A few separate square texture samples sit nearby like evidence. Sparse sensory words name qualities you cannot touch rather than anatomy, set in small bold lowercase grotesk with Swiss-style editorial typography and a thin rule in the margin. The page stays black and white, with extreme white space, restrained asymmetry and slight analogue print imperfections.",
     "traits": [
@@ -65,15 +82,32 @@
     ]
   },
   "ja": {
-    "name": "詩的な標本図鑑",
-    "tagline": "主役を詩的な標本の一頁にします。一部は精密なモノクロ写真、欠けた部分は空白の中の脆い手描きの輪郭。",
+    "name": "白黒の残像・手描き細線で補完・残片修復ノート",
+    "old_name": "詩的な標本図鑑",
+    "open": "白黒写真は半分だけ残し、もう半分は抜いて細線にします。脇に質感を見せる四角いサンプルを3つ切り出すと、実物を分解して見せるようです。",
+    "points": [
+      {
+        "title": "要所を残せば見分けがつく",
+        "text": "枝にとまるオウムの絵では、鳥が細線で描かれた枝を爪でつかんでいます。青と黄色の羽は白黒になり、胸から腹にかけてと長い尾は、細線だけで描かれています。頭、翼の中ほどから上の部分、両足は写真のまま残っています。大半が変わっても、ちゃんとコンゴウインコだとわかります。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "写真の断面が線画につながる",
+        "text": "ラズベリーケーキの絵では、かすかに揺れる細線が右半分の輪郭を描いています。左側の写真に写る断面は中央まで続き、右側の波線にちょうどつながります。両側で層の位置が合っていて、同じケーキに見えます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "主役は一部だけ写真で残し、ほかは細線にします。元の写真から四角い素材の切り抜きをいくつか作り、片側の端に並べます。四角い切り抜きが線画に足りない質感を補うので、大きく余白を空けても寂しくなりません。",
+    "trick_prompt": "白黒の標本風。主役の一部だけを白黒写真で残し、ほかは余白にして細線で輪郭を補う。片側に四角い素材の切り抜きをいくつか並べ、細い縁取りと小文字表記の短い感覚語を添える。",
+    "when": "質感豊かな写真を撮ったときに使います。長毛の猫、オウム、切り分けたケーキ、雪山などに向いています。",
+    "tagline": "主役を詩的な標本ページに仕立てます。一部は精密な白黒写真で、欠けた部分には余白の中に繊細な手描きの輪郭を添えます。",
     "look": "主役は美術館の図録に載る標本のように示されます。一部だけが粒子のある精密な白黒写真で、欠けた部分は手つかずの広い白と、脆く不完全な手描きの輪郭線一本で補われます。そばには独立した正方形の素材見本がいくつか、証拠品のように置かれます。まばらな感覚の言葉は、解剖の説明ではなく触れられない性質を示し、小さく太い小文字のグロテスク体で、スイス風の編集組版に従って置かれ、余白に細い罫線が一本入ります。頁は白黒だけで、余白は極端に広く、控えめな非対称に、アナログ印刷のわずかな不完全さが残ります。",
     "traits": [
-      "標本の図版",
-      "部分的なモノクロ写真",
-      "手描きの欠けた輪郭",
-      "素材見本",
-      "太い小文字のグロテスク",
+      "標本図鑑",
+      "部分的な白黒写真",
+      "手描きで補う欠けた輪郭",
+      "質感サンプル",
+      "小文字の太いゴシック体",
       "極端な余白"
     ],
     "good": [
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "시적인 표본 도감",
-    "tagline": "주인공을 시적인 표본 한 페이지로 만듭니다. 일부는 정밀한 흑백 사진, 빈 부분은 여백 속 연약한 손그림 윤곽.",
+    "name": "흑백 잔상 · 손그림 가는 선으로 빈틈 메우기 · 복원 기록장",
+    "old_name": "시적인 표본 도감",
+    "open": "흑백 사진은 절반만 남기고, 나머지 절반은 비워 둔 채 가는 선으로 그려요. 옆에는 질감 네모 칸 세 개를 따로 잘라 놓아 실물을 해체해 보는 듯해요.",
+    "points": [
+      {
+        "title": "중요한 부분만 남겨도 알아봐요",
+        "text": "나뭇가지에 앉은 앵무새 그림에서는 새가 가는 선으로 그린 가지를 두 발로 붙잡고 있어요. 파란색과 노란색 깃털은 색이 빠져 흑백이 되고, 가슴과 배, 긴 꼬리는 가는 선만 남아요. 머리와 날개 위쪽, 두 발은 원본 사진으로 남겨 둔 덕분에 대부분 바뀌어도 마코앵무라는 걸 알아볼 수 있어요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "사진의 단면이 선화와 딱 이어져요",
+        "text": "라즈베리 케이크 그림에서는 가늘고 살짝 떨리는 선이 오른쪽 절반의 윤곽을 그려요. 왼쪽에 원본 사진으로 남은 케이크 단면은 가운데 선에 닿자마자 오른쪽 물결선으로 이어져요. 양쪽의 층이 이어져 보여서 여전히 같은 케이크 한 조각 같아요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "주요 대상의 일부만 원본 사진으로 남기고 나머지는 비워 둔 뒤, 가는 선으로 윤곽을 이어 주세요. 원본 사진에서 정사각형 질감 조각 몇 개를 잘라 한쪽 가장자리에 놓아요. 네모 조각이 선화에서 빠진 질감을 채워 주니, 넓은 여백이 있어도 허전하지 않아요.",
+    "trick_prompt": "흑백 표본 스타일, 주요 대상의 일부만 흑백 사진으로 남기고 나머지는 여백으로 두어 가는 선으로 윤곽을 완성; 한쪽에 정사각형 질감 조각 몇 개를 배열하고 가는 테두리선과 소문자로 쓴 짧은 감각어를 배치.",
+    "when": "질감이 풍부한 사진을 찍었을 때 써 보세요. 장모종 고양이, 앵무새, 조각 케이크, 눈 덮인 산에 잘 어울려요.",
+    "tagline": "주요 대상을 시적인 표본 페이지로 만들어요. 일부는 정밀한 흑백 사진으로, 빠진 부분은 여백 속에 연약한 손그림 윤곽으로 남겨요.",
     "look": "주인공은 박물관 도록 속 표본처럼 놓입니다. 일부만 입자감 있는 정밀한 흑백 사진으로 보이고, 빠진 부분은 손대지 않은 넓은 흰 여백과 연약하고 불완전한 손그림 윤곽선 하나로 채워집니다. 옆에는 따로 떨어진 정사각형 재질 견본 몇 개가 증거물처럼 놓입니다. 드문드문한 감각어는 해부 설명이 아니라 만질 수 없는 성질을 가리키며, 작고 굵은 소문자 그로테스크 서체로 스위스식 편집 조판에 따라 놓이고, 여백에는 가는 선 하나가 그어집니다. 페이지는 흑백뿐이며 여백은 극단적으로 넓고, 절제된 비대칭에 아날로그 인쇄의 작은 흠이 남습니다.",
     "traits": [
-      "표본 도판",
+      "표본 도감",
       "부분 흑백 사진",
-      "손그림 빈 윤곽",
-      "재질 견본",
-      "굵은 소문자 그로테스크",
-      "극단적 여백"
+      "손으로 그린 빈틈 윤곽",
+      "질감 샘플",
+      "소문자 굵은 고딕체",
+      "극단적인 여백"
     ],
     "good": [
       "형태와 질감이 볼만한 하나의 사물: 나뭇잎, 조개껍데기, 신발, 돌",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "دراسة عيّنة شعرية",
-    "tagline": "يجعل العنصر صفحة عيّنة شعرية: جزء منه صورة دقيقة بالأبيض والأسود، والجزء الناقص خط هش مرسوم في الأبيض المفتوح.",
+    "name": "أثر بالأبيض والأسود · استكمال بخطوط يدوية دقيقة · دفتر ترميم",
+    "old_name": "دراسة عيّنة شعرية",
+    "open": "لا يبقى من الأشياء سوى نصفها في صورة بالأبيض والأسود، بينما يتحول النصف الآخر إلى خطوط دقيقة. وإلى الجانب، تُقصّ ثلاثة مربعات تُظهر ملمس الخامة، كأن الشيء يُفكَّك إلى أجزائه.",
+    "points": [
+      {
+        "title": "يكفي الاحتفاظ بالأجزاء الأساسية للتعرّف إليه",
+        "text": "في صورة الببغاء الواقف على غصن، يثني الطائر مخلبَيه ويتمسك بغصن مرسوم بخطوط دقيقة. يتحول ريشه الأزرق والأصفر إلى درجات رمادية، بينما يظهر الصدر والبطن والذيل الطويل بخطوط دقيقة. وبقي الرأس والجزء الأوسط العلوي من الجناحين والمخلبان كما في الصورة الأصلية. ومع أن معظم الصورة تغيّر، ما زال واضحاً أنه ببغاء مكاو.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "الجزء المصوَّر يلتقي بالرسم الخطي تماماً",
+        "text": "في صورة كعكة التوت العليق، تحدد خطوط دقيقة متمايلة النصف الأيمن من محيط الشكل. وعند خط المنتصف، يلتقي الحشو المصوَّر على اليسار بخط متموج على اليمين. تتطابق مستويات الطبقات في النصفين، فتبدو كأنها قطعة الكعكة نفسها.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "يُحتفظ بجزء مصوَّر من العنصر، بينما يتحول الباقي إلى خطوط دقيقة. ثم تُقصّ من الصورة الأصلية مربعات من الخامة، وتُرتّب بمحاذاة أحد الجوانب. تعيد المربعات إلى الرسم الخطي ملمساً غائباً، فلا يبدو الفراغ الواسع خاوياً.",
+    "trick_prompt": "أسلوب دراسة عيّنة بالأبيض والأسود، جزء من العنصر فقط بتصوير أبيض وأسود، أما الباقي فمساحة بيضاء تكملها خطوط دقيقة؛ على جانب واحد مربعات من قصاصات الخامات، مع خطوط حواف دقيقة وكلمات حسية قصيرة بحروف لاتينية صغيرة.",
+    "when": "يناسب هذا الأسلوب الصور الغنية بالملمس: قط طويل الشعر، أو ببغاء، أو قطعة كعكة، أو جبل ثلجي.",
+    "tagline": "يحوّل العنصر إلى صفحة دليل عينات شاعرية: جزءٌ منه صورة دقيقة بالأبيض والأسود، والجزء الناقص خطوطٌ رقيقة مرسومة باليد في المساحة البيضاء.",
     "look": "يُعرض العنصر كأنه عيّنة في دليل متحف: لا يظهر منه إلا جزء بتصوير أبيض وأسود شديد الدقة محبب، ويُستكمل الجزء الناقص بمساحة بيضاء واسعة لم تُمسّ وخط واحد هش غير متقن مرسوم باليد. وبجانبه بضع عيّنات مربعة منفصلة من الخامات كأنها أدلة مادية. تصف كلمات حسّية متفرقة صفات لا تُلمس لا تشريحاً حرفياً، بخط غروتسك صغير عريض بحروف لاتينية صغيرة، وفق تنضيد تحريري بالأسلوب السويسري، مع خط رفيع في الهامش. تبقى الصفحة بالأبيض والأسود فقط، بفراغ أبيض بالغ الاتساع وعدم تناظر هادئ وعيوب طباعة تناظرية طفيفة.",
     "traits": [
-      "لوحة عيّنات",
-      "صورة أحادية جزئية",
-      "حدّ ناقص مرسوم باليد",
-      "عيّنات خامات",
-      "غروتسك عريض بحروف صغيرة",
-      "فراغ بالغ الاتساع"
+      "دليل عينات",
+      "صورة جزئية بالأبيض والأسود",
+      "خطوط يدوية تحدد الجزء الناقص",
+      "عينات خامات",
+      "حروف غروتيسك صغيرة وسميكة",
+      "مساحة بيضاء شاسعة"
     ],
     "good": [
       "شيء واحد يستحق شكله وسطحه التأمل: ورقة شجر، صدفة، حذاء، حجر",

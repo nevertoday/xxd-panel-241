@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 241｜Poetic Specimen Study
+# XXD Panel 241｜Monochrome Traces · Hand-Drawn Line Infill · Restoration Log
 
 **Makes a poetic specimen page: part precise black-and-white photo, the missing part a fragile drawn contour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Only half of the subject remains as a black-and-white photo. The other half is left blank, with its outline completed in fine lines. Three texture squares sit beside it, as if the object were being taken apart.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Keep the key details and you can still recognise it"><br><strong>Keep the key details and you can still recognise it</strong><br>In the perched parrot image, the bird grips the fine-line branch with its claws curled around it. Its blue and yellow feathers turn black and white; its chest, belly and long tail are left as fine-line outlines. The head, the upper parts of the wings and both claws remain photographic. Even with most of the bird reduced to fine lines, you can still tell it is a macaw.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The photo edge meets the line drawing"><br><strong>The photo edge meets the line drawing</strong><br>In the raspberry cake image, a fine, slightly shaky line traces the right half. The photographed cut face on the left meets the wavy line at the centre. The layers line up across both halves, so it still looks like one cake.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep only part of the subject as a photo; let the rest recede into fine lines. Crop a few square texture samples from the original photo and arrange them along one side. The squares restore the texture missing from the line drawing, so the image still feels substantial with most of it left blank.
+
+Copy this line:
+
+> Black-and-white specimen style, keep only part of the subject as black-and-white photography; leave the rest blank and complete the outline with fine lines; arrange a few square material samples along one side, with fine border lines and short sensory words in lowercase.
+
+**When to use it:** Use this when you have a photo rich in texture: a long-haired cat, a parrot, a piece of cake, or a snowy mountain.
+
+**Formerly:** Poetic Specimen Study<br>**Keywords:** Specimen plate · Partial monochrome photo · Hand-drawn missing contour · Texture samples · Bold lowercase grotesk · Extreme white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 241 prompt.
 
-- **What it looks like:** The subject is shown like a specimen in a museum catalogue: only part of it appears as highly detailed, grainy black-and-white photography, and the missing part is completed by large untouched white space and one fragile, imperfect hand-drawn contour. A few separate square texture samples sit nearby like evidence. Sparse sensory words name qualities you cannot touch rather than anatomy, set in small bold lowercase grotesk with Swiss-style editorial typography and a thin rule in the margin. The page stays black and white, with extreme white space, restrained asymmetry and slight analogue print imperfections.
-- **Keywords:** Specimen plate · Partial monochrome photo · Hand-drawn missing contour · Texture samples · Bold lowercase grotesk · Extreme white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
